@@ -1,5 +1,7 @@
 # critol-finance
-App de finanzas bursátiles bilingüe (ES/EN) colaborativa con análisis en tiempo real, cotizaciones, alertas inteligentes, modelo freemium y comunidad open-source bajo licencia MIT.
+Aplicación de finanzas bursátiles bilingüe (ES/EN) colaborativa con análisis en tiempo real, cotizaciones, alertas inteligentes, modelo freemium y comunidad open-source bajo licencia Apache-2.0.
+
+Collaborative bilingual (ES/EN) market-finance application with real-time analysis, quotes, smart alerts, a freemium model, and an open-source community under the Apache-2.0 license.
 
 ## CristoFinance – setup
 
@@ -18,6 +20,16 @@ Frontend: http://localhost:3000 · API: http://localhost:4000. Migrations run on
 ```
 cd backend && npm ci && npx prisma generate && npm test && npm run dev
 cd frontend && npm ci && npm run dev
+```
+
+### Desarrollo móvil / Mobile development
+
+El starter móvil está en `mobile/` y usa Expo con React Native:
+
+The mobile starter lives in `mobile/` and uses Expo with React Native:
+
+```
+cd mobile && npm install && npm run start
 ```
 
 ### Security notes
